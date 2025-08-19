@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GestionnaireDeTache</string>
+    <string name="Valider">All tasks completed</string>
+    <string name="Ok">Nice work!</string>
+</resources>
